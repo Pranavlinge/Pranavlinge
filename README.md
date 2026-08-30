@@ -1,7 +1,7 @@
 ## Hi there 👋
 
 # 💫 About Me:
-## 👋 Hi, I'm Pranav Linge<br><br>### 📊 About Me:<br><br>🎯 I'm an aspiring **Data Analyst** passionate about transforming data into meaningful insights.<br>💻 Skilled in **Excel • SQL • Power BI • Python • MySQL**<br>📈 Experienced in **Data Cleaning, Data Analysis, Data Visualization, Dashboard Development & Reporting**<br>🔍 I enjoy analyzing datasets, identifying trends, and generating insights to support **data-driven business decisions**.<br>🚀 I've worked on projects including **Amazon Sales Analysis Dashboard, Sales Data Analysis, and Excel Sales Dashboard**.<br>🌱 Continuously improving my skills in **Data Analytics, SQL, Power BI, Excel, and Python**.<br>🎯 Looking for opportunities to apply my analytical skills and contribute to **data-driven decision-making**.
+## 👋 Hi, I'm Pranav Linge<br><br>### 📊 About Me:<br><br>🎯 I'm an aspiring Data Analyst passionate about transforming data into meaningful insights.<br><br>💻 Skilled in Excel • SQL • Power BI • Python • MySQL<br><br>📈 Experienced in Data Cleaning, Data Analysis, Data Visualization, Dashboard Development & Reporting<br><br>🔍 I enjoy analyzing datasets, identifying trends, and generating insights to support data-driven business decisions.<br><br>🚀 I've worked on projects including Amazon Sales Analysis Dashboard, Sales Data Analysis, and Excel Sales Dashboard.<br><br>🌱 Continuously improving my skills in Data Analytics, SQL, Power BI, Excel, and Python.<br><br>🎯 Looking for opportunities to apply my analytical skills and contribute to data-driven decision-making.
 
 
 ## 🌐 Socials:
